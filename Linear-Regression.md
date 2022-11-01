@@ -20,3 +20,4 @@ Hypothesis: use to make predictions
 **cost function**: 
 1. **Squared error function**:the average of sum of the square errors between the predictions on the training set minus the actual values on the training set
 
+![image](https://user-images.githubusercontent.com/78890300/199171761-c02fd0fa-b932-4395-a7f1-34f4c059484b.png)
