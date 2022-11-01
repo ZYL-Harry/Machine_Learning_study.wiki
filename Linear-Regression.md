@@ -23,6 +23,7 @@ Hypothesis: use to make predictions
 
 ### Cost function
 To better visulize the cost function, we do this:
+
 ![image](https://user-images.githubusercontent.com/78890300/199174704-64f6e439-e2dc-42a5-b2ac-7765dc4d37eb.png)
 
 Discuss simplized hypothesis and cost function:
