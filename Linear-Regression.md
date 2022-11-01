@@ -55,4 +55,4 @@ If there are two θs, then the cost function will be **a 3-dimensional surface p
 
 To better visualize it, **the contour figure** is often used:
 
-![image](https://user-images.githubusercontent.com/78890300/199206311-4615a6aa-95dd-431f-b283-8b6f03f4f318.png)
+![image](https://user-images.githubusercontent.com/78890300/199207123-07abe90c-08a7-4650-9990-518c0c0e3647.png)
