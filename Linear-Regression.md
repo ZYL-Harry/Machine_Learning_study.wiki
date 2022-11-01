@@ -25,6 +25,7 @@ Hypothesis: use to make predictions
 To better visulize the cost function, we do this:
 ![image](https://user-images.githubusercontent.com/78890300/199174704-64f6e439-e2dc-42a5-b2ac-7765dc4d37eb.png)
 Discuss simplized hypothesis and cost function:
+For each value of θ, it corresponds to a different hypothesis and a different value of cost function
 ![image](https://user-images.githubusercontent.com/78890300/199177214-b97bc611-c357-4b4c-9ea0-2412ade334cc.png)
 
 ***
@@ -34,3 +35,8 @@ Discuss simplized hypothesis and cost function:
 ***
 
 ![image](https://user-images.githubusercontent.com/78890300/199179257-ac6057d5-7c3f-481e-bc34-e53aaafe38c0.png)
+
+***
+
+![image](https://user-images.githubusercontent.com/78890300/199179486-00a2dbb9-3831-4c2a-89b5-2a2307574553.png)
+Then, it is easy to find the value of θ which can minimize the cost function and find the proper hypothesis
