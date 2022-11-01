@@ -39,4 +39,7 @@ For each value of θ, it corresponds to a different hypothesis and a different v
 ***
 
 ![image](https://user-images.githubusercontent.com/78890300/199179486-00a2dbb9-3831-4c2a-89b5-2a2307574553.png)
+
+***
+
 Then, it is easy to find the value of θ which can minimize the cost function and find the proper hypothesis
