@@ -56,3 +56,16 @@ If there are two θs, then the cost function will be **a 3-dimensional surface p
 To better visualize it, **the contour figure** is often used:
 
 ![image](https://user-images.githubusercontent.com/78890300/199207123-07abe90c-08a7-4650-9990-518c0c0e3647.png)
+
+### Gradient descent
+* Function: minimizing the cost function
+* Procedure: 
+> 1. Find an initial point to start
+> 2. Take a step in the direction of steepest descent
+> 3. Repeat step2, until converge to a local optimum
+
+* Mathematical expression:
+![image](https://user-images.githubusercontent.com/78890300/199241910-c1647f4f-a6ec-4ba2-89d0-fcbfc8445e66.png) 
+> * **α** is called **the learning rate**, which controls how big a step we take downhill with gradient descent
+> * Gradient descent => simultaneous update
+> 
