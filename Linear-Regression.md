@@ -26,3 +26,11 @@ To better visulize the cost function, we do this:
 ![image](https://user-images.githubusercontent.com/78890300/199174704-64f6e439-e2dc-42a5-b2ac-7765dc4d37eb.png)
 Discuss simplized hypothesis and cost function:
 ![image](https://user-images.githubusercontent.com/78890300/199177214-b97bc611-c357-4b4c-9ea0-2412ade334cc.png)
+
+***
+
+![image](https://user-images.githubusercontent.com/78890300/199179018-a3ac00ab-c758-458d-86bb-54deaca76f06.png)
+
+***
+
+![image](https://user-images.githubusercontent.com/78890300/199179257-ac6057d5-7c3f-481e-bc34-e53aaafe38c0.png)
