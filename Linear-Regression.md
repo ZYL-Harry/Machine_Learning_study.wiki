@@ -13,3 +13,10 @@ Hypothesis: use to make predictions
 
 ![image](https://user-images.githubusercontent.com/78890300/199167638-ff5b0a4d-a21b-4d76-8f05-b8f51d501fd7.png)
 ### How to chose θ
+**Goal**: find the values of θs so that cost function is minimized
+
+![image](https://user-images.githubusercontent.com/78890300/199170255-79a121b3-a433-4bf8-9b3f-43c38d3fac66.png)
+
+**cost function**: 
+1. **Squared error function**:the average of sum of the square errors between the predictions on the training set minus the actual values on the training set
+
