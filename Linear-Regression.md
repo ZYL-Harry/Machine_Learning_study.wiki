@@ -20,3 +20,9 @@ Hypothesis: use to make predictions
 **cost function**: Squared error function: 
 
 ![image](https://user-images.githubusercontent.com/78890300/199171761-c02fd0fa-b932-4395-a7f1-34f4c059484b.png)
+
+### Cost function
+To better visulize the cost function, we do this:
+![image](https://user-images.githubusercontent.com/78890300/199174704-64f6e439-e2dc-42a5-b2ac-7765dc4d37eb.png)
+Discuss simplized hypothesis and cost function:
+![image](https://user-images.githubusercontent.com/78890300/199177214-b97bc611-c357-4b4c-9ea0-2412ade334cc.png)
