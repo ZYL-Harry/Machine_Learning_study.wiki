@@ -46,3 +46,13 @@ For each value of θ, it corresponds to a different hypothesis and a different v
 ***
 
 Then, it is easy to find the value of θ which can minimize the cost function and find the proper hypothesis
+
+***
+
+If there are two θs, then the cost function will be **a 3-dimensional surface plot**:
+
+![image](https://user-images.githubusercontent.com/78890300/199205836-d07424a1-8aab-42da-8940-1bcaeba487ec.png)
+
+To better visualize it, **the contour figure** is often used:
+
+![image](https://user-images.githubusercontent.com/78890300/199206311-4615a6aa-95dd-431f-b283-8b6f03f4f318.png)
