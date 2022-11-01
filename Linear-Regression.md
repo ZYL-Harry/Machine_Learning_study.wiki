@@ -9,3 +9,7 @@
 _Start with fitting linear functions, and then build on this to more complex models and more complex learning algorithms_
 
 ## How to represent hypothesis
+Hypothesis: use to make predictions
+
+![image](https://user-images.githubusercontent.com/78890300/199167638-ff5b0a4d-a21b-4d76-8f05-b8f51d501fd7.png)
+### How to chose θ
