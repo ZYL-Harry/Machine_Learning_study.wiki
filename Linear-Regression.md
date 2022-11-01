@@ -17,7 +17,6 @@ Hypothesis: use to make predictions
 
 ![image](https://user-images.githubusercontent.com/78890300/199170255-79a121b3-a433-4bf8-9b3f-43c38d3fac66.png)
 
-**cost function**: 
-1. **Squared error function**: 
+**cost function**: Squared error function: 
 
 ![image](https://user-images.githubusercontent.com/78890300/199171761-c02fd0fa-b932-4395-a7f1-34f4c059484b.png)
