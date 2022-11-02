@@ -83,7 +83,8 @@ Then, update the parameter θs simultaneously\
 The process in the contour figure is shown:\
 ![image](https://user-images.githubusercontent.com/78890300/199417843-887eeb06-e043-43fc-926d-84ad32e01cd8.png)
 
-_**Tip**: \_
-_* "Batch" Gradient Descent---Each step of gradient descent uses all the training examples_
-_* Gradient Descent is better when solving problems with large data set_
-_* There are also some other methods to solve the minimum of the cost function, like normal equations methods_
+_**Tip**:_
+
+* _"Batch" Gradient Descent---Each step of gradient descent uses all the training examples_
+* _Gradient Descent is better when solving problems with large data set_
+* _There are also some other methods to solve the minimum of the cost function, like normal equations methods_
