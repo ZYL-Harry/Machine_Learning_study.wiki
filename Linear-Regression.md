@@ -67,7 +67,7 @@ To better visualize it, **the contour figure** is often used:
 
 * Mathematical expression:
 
-![image](https://user-images.githubusercontent.com/78890300/199241910-c1647f4f-a6ec-4ba2-89d0-fcbfc8445e66.png) 
+![image]([https://user-images.githubusercontent.com/78890300/199241910-c1647f4f-a6ec-4ba2-89d0-fcbfc8445e66.png]#pic_center) 
 > * **α** is called **the learning rate**, which controls how big a step we take downhill with gradient descent(updating the parameter θj), it is always a positive number
 > ![image](https://user-images.githubusercontent.com/78890300/199378227-944a56bf-1ae0-400a-8c6f-3d4be9094014.png)\
 > _If the parameter θ is already at a local minimum, what will on step of gradient descent do?_
