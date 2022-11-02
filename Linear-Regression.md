@@ -73,7 +73,7 @@ To better visualize it, **the contour figure** is often used:
 > _If the parameter θ is already at a local minimum, what will on step of gradient descent do?_
 > _Then, the parameter θ won't change, it will **keep the solution at the local optimum**._\
 >![image](https://user-images.githubusercontent.com/78890300/199378995-ef017576-0272-4b4a-925f-901db245b7d9.png)
->![image](https://user-images.githubusercontent.com/78890300/199379486-20c2ad09-009b-47d8-999b-bf4ba8cac49b.png)\
+>![image](https://user-images.githubusercontent.com/78890300/199380585-fd25ed36-a6b6-4730-a74e-d83d8450e922.png)\
 > * Gradient descent => simultaneous update
 > * The derivative term:\
 >![image](https://user-images.githubusercontent.com/78890300/199377677-aaf49b00-0418-4c56-b49e-4d099742536a.png)
