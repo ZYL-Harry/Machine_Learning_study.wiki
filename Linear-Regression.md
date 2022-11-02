@@ -50,7 +50,7 @@ Then, it is easy to find the value of θ which can minimize the cost function an
 
 ***
 
-If there are two θs, then the cost function will be **a 3-dimensional surface plot**:
+If there are two θs, then the cost function will be **a 3-dimensional surface plot-a convex function**:
 
 ![image](https://user-images.githubusercontent.com/78890300/199205836-d07424a1-8aab-42da-8940-1bcaeba487ec.png)
 
@@ -84,4 +84,4 @@ Then, put together **gradient descent** with **the cost function** to get **an a
 * Key: the derivative term:\
 ![image](https://user-images.githubusercontent.com/78890300/199414036-6f8c20e6-a382-4488-a83c-a46bc5c8b9a1.png)\
 ![image](https://user-images.githubusercontent.com/78890300/199414504-7d46fa75-bfb1-4513-b5ee-b1cf4f88f831.png)
-
+Then, update the parameter θs simultaneously
