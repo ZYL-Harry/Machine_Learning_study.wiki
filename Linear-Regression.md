@@ -85,6 +85,6 @@ The process in the contour figure is shown:\
 
 _**Tip**:_
 
-* _"Batch" Gradient Descent---Each step of gradient descent uses all the training examples_
-* _Gradient Descent is better when solving problems with large data set_
-* _There are also some other methods to solve the minimum of the cost function, like normal equations methods_
+* _"Batch" Gradient Descent---**Each step** of gradient descent uses **all the training examples**_
+* _Gradient Descent is better when solving problems with **large data set**_
+* _There are also **some other methods** to solve the minimum of the cost function, like normal equations methods_
