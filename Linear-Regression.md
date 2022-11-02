@@ -65,8 +65,8 @@ To better visualize it, **the contour figure** is often used:
 ![image](https://user-images.githubusercontent.com/78890300/199241910-c1647f4f-a6ec-4ba2-89d0-fcbfc8445e66.png#pic_center) 
 > * **α** is called **the learning rate**, which controls how big a step we take downhill with gradient descent(updating the parameter θj), it is always a positive number
 > ![image](https://user-images.githubusercontent.com/78890300/199378227-944a56bf-1ae0-400a-8c6f-3d4be9094014.png)\
-> _If the parameter θ is already at a local minimum, what will on step of gradient descent do?_
-> _Then, the parameter θ won't change, it will **keep the solution at the local optimum**._\
+> _**Q**: If the parameter θ is already at a local minimum, what will on step of gradient descent do?_\
+> _**A**: Then, the parameter θ won't change, it will **keep the solution at the local optimum**._\
 >![image](https://user-images.githubusercontent.com/78890300/199378995-ef017576-0272-4b4a-925f-901db245b7d9.png)
 >![image](https://user-images.githubusercontent.com/78890300/199380585-fd25ed36-a6b6-4730-a74e-d83d8450e922.png)\
 > * Gradient descent => simultaneous update
@@ -78,5 +78,12 @@ Then, put together **gradient descent** with **the cost function** to get **an a
 ![image](https://user-images.githubusercontent.com/78890300/199412840-5781565b-5a56-421a-ac2f-78fa8bdd310a.png)
 * Key: the derivative term:\
 ![image](https://user-images.githubusercontent.com/78890300/199414036-6f8c20e6-a382-4488-a83c-a46bc5c8b9a1.png)\
-![image](https://user-images.githubusercontent.com/78890300/199414504-7d46fa75-bfb1-4513-b5ee-b1cf4f88f831.png)
-Then, update the parameter θs simultaneously
+![image](https://user-images.githubusercontent.com/78890300/199414504-7d46fa75-bfb1-4513-b5ee-b1cf4f88f831.png)\
+Then, update the parameter θs simultaneously\
+The process in the contour figure is shown:\
+![image](https://user-images.githubusercontent.com/78890300/199417843-887eeb06-e043-43fc-926d-84ad32e01cd8.png)
+
+_**Tip**: \_
+_* "Batch" Gradient Descent---Each step of gradient descent uses all the training examples_
+_* Gradient Descent is better when solving problems with large data set_
+_* There are also some other methods to solve the minimum of the cost function, like normal equations methods_
