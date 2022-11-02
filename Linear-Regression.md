@@ -93,12 +93,13 @@ _**Tip**:_
 ### 1. Create a 5*5 identity matrix
 ```
 A = np.eye(5)
-```python
-Output: \
+```
+
+Output: 
 >[[1. 0. 0. 0. 0.]\
   [0. 1. 0. 0. 0.]\
   [0. 0. 1. 0. 0.]\
   [0. 0. 0. 1. 0.]\
-  [0. 0. 0. 0. 1.]]\
+  [0. 0. 0. 0. 1.]]
 
 ### 2. Linear regression with one variable
