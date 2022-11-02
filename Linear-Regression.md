@@ -103,3 +103,87 @@ Output:
   [0. 0. 0. 0. 1.]]
 
 ### 2. Linear regression with one variable
+2.1 Plotting the data
+```path = 'D:/新建文件夹/机器学习/Machine_Learning_exercise/exercise_1/ex1data1.txt'
+data = pd.read_csv(path, header=None, names=['Population', 'Profit'])
+plt.figure()
+data.plot(kind='scatter', x='Population', y='Profit', color='red', marker='x', figsize=(10,10), xlabel='Population of City in 10,000s', ylabel='Profit in $10,000s')
+plt.show()
+```
+Output: \
+![image](https://user-images.githubusercontent.com/78890300/199542391-33ea17b7-88a2-4f9d-96ed-39de93f1c0d4.png)
+
+2.2 main function
+```
+if __name__ == '__main__':
+    # add an additional first column to X and set it to all ones
+    data.insert(0, 'Ones', 1)
+
+    # take the value of x[ones,population] and y[profit]
+    x = data.loc[:, ['Ones', 'Population']]
+    x = np.matrix(x.values)
+    y = data.loc[:, ['Profit']]
+    y = np.matrix(y.values)
+    # initialize theta
+    theta = np.matrix(np.array([0, 0]))
+    # compute the cost function
+    J = Cost_Function(x, y, theta)
+
+    # gradient descent
+    alpha = 0.01
+    iterations = 1500
+    j = np.zeros(iterations)
+    for i in range(iterations):
+        # compute the cost function
+        j[i] = Cost_Function(x, y, theta)
+        # update theta
+        theta = Update_theta(x, y, theta, alpha)
+```
+
+2.3 Cost Function
+```
+def Cost_Function(x, y, theta):
+    inner = np.power(((theta * x.T) - y.T), 2)
+    return np.sum(inner) / (2 * len(x))
+```
+
+2.4 Update θs
+```
+def Update_theta(x, y, theta, alpha):
+    error = (theta * x.T) - y.T
+    error_sum0 = np.sum(error) / len(x)
+    error_sum1 = np.sum(error * x[:, 1]) / len(x)
+    # need another variable to replace θ assignment
+    temp = np.matrix(np.zeros(theta.shape))
+    temp[0, 0] = theta[0, 0] - alpha * error_sum0
+    temp[0, 1] = theta[0, 1] - alpha * error_sum1
+    theta = temp
+    return theta
+```
+Output:
+> [[-3.63029144  1.16636235]]
+
+2.5 plot the regression figure
+```
+xx = np.linspace(data.Population.min(), data.Population.max(), 100)
+f = theta[0, 0] + theta[0, 1] * xx
+plt.figure()
+data.plot(kind='scatter', x='Population', y='Profit', color='red', marker='x', figsize=(10, 10),xlabel='Population of City in 10,000s', ylabel='Profit in $10,000s')
+plt.plot(xx, f, color='blue')
+plt.show()
+```
+Output:
+> ![image](https://user-images.githubusercontent.com/78890300/199544403-0814dc2a-1521-48b1-b791-cdf127afef57.png)
+
+2.6 predictions
+```
+information1 = np.matrix(np.array([1, 3.5]))
+    prediction1 = theta * information1.T
+    print(prediction1)
+    information2 = np.matrix(np.array([1, 7]))
+    prediction2 = theta * information2.T
+    print(prediction2)
+```
+Output:
+> [[0.45197679]]\
+[[4.53424501]]
