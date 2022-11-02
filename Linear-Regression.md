@@ -67,7 +67,7 @@ To better visualize it, **the contour figure** is often used:
 
 * Mathematical expression:
 
-![image]([https://user-images.githubusercontent.com/78890300/199241910-c1647f4f-a6ec-4ba2-89d0-fcbfc8445e66.png]#pic_center) 
+![image](https://user-images.githubusercontent.com/78890300/199241910-c1647f4f-a6ec-4ba2-89d0-fcbfc8445e66.png#pic_center) 
 > * **α** is called **the learning rate**, which controls how big a step we take downhill with gradient descent(updating the parameter θj), it is always a positive number
 > ![image](https://user-images.githubusercontent.com/78890300/199378227-944a56bf-1ae0-400a-8c6f-3d4be9094014.png)\
 > _If the parameter θ is already at a local minimum, what will on step of gradient descent do?_
@@ -75,6 +75,13 @@ To better visualize it, **the contour figure** is often used:
 >![image](https://user-images.githubusercontent.com/78890300/199378995-ef017576-0272-4b4a-925f-901db245b7d9.png)
 >![image](https://user-images.githubusercontent.com/78890300/199380585-fd25ed36-a6b6-4730-a74e-d83d8450e922.png)\
 > * Gradient descent => simultaneous update
-> * The derivative term:\
+> * **The derivative term**:\
 >![image](https://user-images.githubusercontent.com/78890300/199377677-aaf49b00-0418-4c56-b49e-4d099742536a.png)
+
+### Gradient descent for linear regression
+Then, put together **gradient descent** with **the cost function** to get **an algorithm for linear regression** for fitting a straight line to our data\
+![image](https://user-images.githubusercontent.com/78890300/199412840-5781565b-5a56-421a-ac2f-78fa8bdd310a.png)
+* Key: the derivative term:\
+![image](https://user-images.githubusercontent.com/78890300/199414036-6f8c20e6-a382-4488-a83c-a46bc5c8b9a1.png)\
+![image](https://user-images.githubusercontent.com/78890300/199414504-7d46fa75-bfb1-4513-b5ee-b1cf4f88f831.png)
 
