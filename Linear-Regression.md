@@ -173,7 +173,7 @@ plt.plot(xx, f, color='blue')
 plt.show()
 ```
 Output:
-> ![image](https://user-images.githubusercontent.com/78890300/199544403-0814dc2a-1521-48b1-b791-cdf127afef57.png)
+![image](https://user-images.githubusercontent.com/78890300/199544403-0814dc2a-1521-48b1-b791-cdf127afef57.png)
 
 2.6 predictions
 ```
