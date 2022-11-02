@@ -66,6 +66,14 @@ To better visualize it, **the contour figure** is often used:
 
 * Mathematical expression:
 ![image](https://user-images.githubusercontent.com/78890300/199241910-c1647f4f-a6ec-4ba2-89d0-fcbfc8445e66.png) 
-> * **α** is called **the learning rate**, which controls how big a step we take downhill with gradient descent
+> * **α** is called **the learning rate**, which controls how big a step we take downhill with gradient descent(updating the parameter θj), it is always a positive number
+![image](https://user-images.githubusercontent.com/78890300/199378227-944a56bf-1ae0-400a-8c6f-3d4be9094014.png)
+_If the parameter θ is already at a local minimum, what will on step of gradient descent do? _
+_Then, the parameter θ won't change, it will **keep the solution at the local optimum**._
+![image](https://user-images.githubusercontent.com/78890300/199378995-ef017576-0272-4b4a-925f-901db245b7d9.png)
+![image](https://user-images.githubusercontent.com/78890300/199379486-20c2ad09-009b-47d8-999b-bf4ba8cac49b.png)
+
 > * Gradient descent => simultaneous update
-> 
+> * The derivative term:
+![image](https://user-images.githubusercontent.com/78890300/199377677-aaf49b00-0418-4c56-b49e-4d099742536a.png)
+
