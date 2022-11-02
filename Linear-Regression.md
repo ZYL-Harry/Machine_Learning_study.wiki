@@ -73,7 +73,7 @@ To better visualize it, **the contour figure** is often used:
 > * **The derivative term**:\
 >![image](https://user-images.githubusercontent.com/78890300/199377677-aaf49b00-0418-4c56-b49e-4d099742536a.png)
 
-### Gradient descent for linear regression
+#### Gradient descent for linear regression
 Then, put together **gradient descent** with **the cost function** to get **an algorithm for linear regression** for fitting a straight line to our data\
 ![image](https://user-images.githubusercontent.com/78890300/199412840-5781565b-5a56-421a-ac2f-78fa8bdd310a.png)
 * Key: the derivative term:\
