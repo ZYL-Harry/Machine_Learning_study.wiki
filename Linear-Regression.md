@@ -88,3 +88,17 @@ _**Tip**:_
 * _"Batch" Gradient Descent---**Each step** of gradient descent uses **all the training examples**_
 * _Gradient Descent is better when solving problems with **large data set**_
 * _There are also **some other methods** to solve the minimum of the cost function, like normal equations methods_
+
+## Exercise by python
+### 1. Create a 5*5 identity matrix
+```
+A = np.eye(5)
+```python
+Output: \
+>[[1. 0. 0. 0. 0.]\
+  [0. 1. 0. 0. 0.]\
+  [0. 0. 1. 0. 0.]\
+  [0. 0. 0. 1. 0.]\
+  [0. 0. 0. 0. 1.]]\
+
+### 2. Linear regression with one variable
