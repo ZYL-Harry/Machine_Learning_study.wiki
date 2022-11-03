@@ -143,7 +143,8 @@ if __name__ == '__main__':
     theta_iterations = np.delete(theta_all, 0, 0)
 ```
 
-2.3 Cost Function
+2.3 Cost Function\
+![image](https://user-images.githubusercontent.com/78890300/199727181-3a2913ff-6e46-46ef-a075-3b9580c1e2ff.png)
 ```
 def Cost_Function(x, y, theta):
     inner = np.power(((theta * x.T) - y.T), 2)
