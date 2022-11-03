@@ -132,12 +132,15 @@ if __name__ == '__main__':
     # gradient descent
     alpha = 0.01
     iterations = 1500
-    j = np.zeros(iterations)
+    j = np.zeros((iterations, 1))
+    theta_all = theta
     for i in range(iterations):
         # compute the cost function
         j[i] = Cost_Function(x, y, theta)
         # update theta
         theta = Update_theta(x, y, theta, alpha)
+        theta_all = np.row_stack((theta_all, theta))
+    theta_iterations = np.delete(theta_all, 0, 0)
 ```
 
 2.3 Cost Function
@@ -175,7 +178,38 @@ plt.show()
 Output:\
 ![image](https://user-images.githubusercontent.com/78890300/199544403-0814dc2a-1521-48b1-b791-cdf127afef57.png)
 
-2.6 predictions
+2.6 visualize the cost function
+```
+fig = plt.figure()
+ax = plt.axes(projection='3d')
+theta0, theta1 = np.meshgrid(theta_iterations[:, 0].ravel().T, theta_iterations[:, 1].ravel().T)
+j_plot = np.zeros((iterations,iterations))
+for i in range(iterations):
+    for j in range(iterations):
+        theta_temp = [theta0[i, j], theta1[i, j]]
+        j_plot[i, j] = Cost_Function(x, y, theta_temp)
+ax.plot_surface(theta0, theta1, j_plot, cmap='rainbow')
+ax.set_xlabel('θ0')
+ax.set_ylabel('θ1')
+ax.set_zlabel('J')
+plt.show()
+```
+Output:\
+![image](https://user-images.githubusercontent.com/78890300/199716890-69ca4f81-58cf-4ad5-afd0-e25702f85a5b.png)
+
+2.7 plot the contour figure
+```
+plt.figure()
+plt.contour(theta0, theta1, j_plot)
+plt.plot(theta[0, 0], theta[0, 1], color='red', marker='x')
+plt.xlabel('θ0')
+plt.ylabel('θ1')
+plt.show()
+```
+Output:\
+![image](https://user-images.githubusercontent.com/78890300/199717048-d2f07afd-838d-44aa-b648-f51e8e8cb211.png)
+
+2.8 predictions
 ```
 information1 = np.matrix(np.array([1, 3.5]))
     prediction1 = theta * information1.T
