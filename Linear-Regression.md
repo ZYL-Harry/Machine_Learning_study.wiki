@@ -224,7 +224,7 @@ Output:
 [[4.53424501]]
 
 # Linear regression with multiple variables
-## New type of hypothesis: 
+## New type of hypothesis
 ![image](https://user-images.githubusercontent.com/78890300/199872677-2e431eef-4867-42ef-be95-ef7bfe0fc486.png)\
 For convenience of notation, we have the following process: \
 ![image](https://user-images.githubusercontent.com/78890300/199873634-b23be821-e527-42e3-b96c-cdcf6e588e59.png)
