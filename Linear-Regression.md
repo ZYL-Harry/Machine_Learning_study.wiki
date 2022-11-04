@@ -222,3 +222,17 @@ information1 = np.matrix(np.array([1, 3.5]))
 Output:
 > [[0.45197679]]\
 [[4.53424501]]
+
+# Linear regression with multiple variables
+## New type of hypothesis: \
+![image](https://user-images.githubusercontent.com/78890300/199872677-2e431eef-4867-42ef-be95-ef7bfe0fc486.png)\
+For convenience of notation, we have the following process: \
+![image](https://user-images.githubusercontent.com/78890300/199873634-b23be821-e527-42e3-b96c-cdcf6e588e59.png)
+
+## Gradient descent for linear regression with multiple variables
+* Cost Function: \
+![image](https://user-images.githubusercontent.com/78890300/199874355-1a8ee76e-a009-4717-ad24-1519833f6ea4.png)
+* The gradient descent is like\
+![image](https://user-images.githubusercontent.com/78890300/199875188-95d04322-70c3-4c07-a958-fbf871da4e22.png)
+* To sum up:\
+![image](https://user-images.githubusercontent.com/78890300/199875627-46135b84-0b72-44bb-b8cf-0b428161382f.png)
