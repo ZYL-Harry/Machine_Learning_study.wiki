@@ -285,5 +285,5 @@ Introduce a method from **least square**, which is often used to **solve equatio
 ## Normal equation and non-invertibility
 Issue: if X^{T}X is non-invertible\
 Situation: 
-1. redundant features(linearly dependent): delete the repeated ones
-2. too many features(e.g. m≤n): delete some features; or use regularization
+* redundant features(linearly dependent): delete the repeated ones
+* too many features(e.g. m≤n): delete some features; or use regularization
