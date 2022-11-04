@@ -281,3 +281,9 @@ Introduce a method from **least square**, which is often used to **solve equatio
 
 ## Gradient descent VS Normal equation
 ![image](https://user-images.githubusercontent.com/78890300/200009022-67f2a441-6c9a-42fe-b8fa-d3e9e2fc4b93.png)
+
+## Normal equation and non-invertibility
+Issue: if X^{T}X is non-invertible\
+Situation: 
+1. redundant features(linearly dependent): delete the repeated ones
+2. too many features(e.g. m≤n): delete some features; or use regularization
