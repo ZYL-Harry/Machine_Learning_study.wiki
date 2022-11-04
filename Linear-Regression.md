@@ -276,7 +276,7 @@ Sometimes, a straight line can't fit the data set well, then we can **use some p
 > design matrix: \
 ![image](https://user-images.githubusercontent.com/78890300/200005885-42a76ab7-3a46-4ac0-8ccd-f2028b46d197.png)
 * find the minimum of J(θ)\
-Introduce a method from least square, which is often used to solve the equations with no solution\
+Introduce a method from **least square**, which is often used to **solve equations with no solution**, using the knowledge of **projection**\
 ![image](https://user-images.githubusercontent.com/78890300/200009641-8106bb74-4e1d-482f-8422-fbd1afdd30ff.png)
 
 ## Gradient descent VS Normal equation
