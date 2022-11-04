@@ -272,3 +272,7 @@ Sometimes, a straight line can't fit the data set well, then we can **use some p
 * Function: method to solve for θ analytically
 * Example: \
 ![image](https://user-images.githubusercontent.com/78890300/200003187-9f6f478e-6d10-4462-80a9-a2016c7053ab.png)
+> for m examples (x1,y1), ……, (xm,ym); n features
+> design matrix: \
+![image](https://user-images.githubusercontent.com/78890300/200005885-42a76ab7-3a46-4ac0-8ccd-f2028b46d197.png)
+
