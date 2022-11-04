@@ -258,3 +258,7 @@ _2. Making sure gredient descent is working correctly: **observing the cost func
 >> * _If α is too large, J(θ) may not decrease on every iteration==>may not converge_
 
 > _**Therefore, plot J(θ) with different α, and then pick the α that seems to cause J(θ) decrease most rapidly**_
+
+## Create new features
+Sometimes, we can create new features to get a better model
+![image](https://user-images.githubusercontent.com/78890300/199919497-7ca39e6b-347a-45a8-8716-2dfac85ee786.png)
