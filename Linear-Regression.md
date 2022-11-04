@@ -247,4 +247,4 @@ For convenience of notation, we have the following process: \
 1. **dividing by the maximum value** to get every feature into **approximately a -1≤x≤1 range**\
 ![image](https://user-images.githubusercontent.com/78890300/199909312-571b240a-846f-4667-81f4-c6c45da977b1.png)
 2. mean normalization: **subtracting the mean value** firstly, then **dividing by the range of the feature values** to make features have **approximately zeros mean**\
-![image](https://user-images.githubusercontent.com/78890300/199909947-317c70b7-9fdc-4d0e-9473-266f5e07fbc8.png)
+![image](https://user-images.githubusercontent.com/78890300/199910173-fe9ba658-c0a0-4018-9040-f1dc0a8a3152.png)
