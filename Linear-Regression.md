@@ -275,4 +275,9 @@ Sometimes, a straight line can't fit the data set well, then we can **use some p
 > for m examples (x1,y1), ……, (xm,ym); n features
 > design matrix: \
 ![image](https://user-images.githubusercontent.com/78890300/200005885-42a76ab7-3a46-4ac0-8ccd-f2028b46d197.png)
+* find the minimum of J(θ)\
+Introduce a method from least square, which is often used to solve the equations with no solution\
+![image](https://user-images.githubusercontent.com/78890300/200009641-8106bb74-4e1d-482f-8422-fbd1afdd30ff.png)
 
+## Gradient descent VS Normal equation
+![image](https://user-images.githubusercontent.com/78890300/200009022-67f2a441-6c9a-42fe-b8fa-d3e9e2fc4b93.png)
