@@ -213,11 +213,11 @@ Output:\
 2.8 predictions
 ```
 information1 = np.matrix(np.array([1, 3.5]))
-    prediction1 = theta * information1.T
-    print(prediction1)
-    information2 = np.matrix(np.array([1, 7]))
-    prediction2 = theta * information2.T
-    print(prediction2)
+prediction1 = theta * information1.T
+print(prediction1)
+information2 = np.matrix(np.array([1, 7]))
+prediction2 = theta * information2.T
+print(prediction2)
 ```
 Output:
 > [[0.45197679]]\
@@ -270,3 +270,5 @@ Sometimes, a straight line can't fit the data set well, then we can **use some p
 
 ## Normal equation
 * Function: method to solve for θ analytically
+* Example: \
+![image](https://user-images.githubusercontent.com/78890300/200003187-9f6f478e-6d10-4462-80a9-a2016c7053ab.png)
