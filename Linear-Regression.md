@@ -248,3 +248,13 @@ For convenience of notation, we have the following process: \
 ![image](https://user-images.githubusercontent.com/78890300/199909312-571b240a-846f-4667-81f4-c6c45da977b1.png)
 2. mean normalization: **subtracting the mean value** firstly, then **dividing by the range of the feature values** to make features have **approximately zeros mean**\
 ![image](https://user-images.githubusercontent.com/78890300/199910173-fe9ba658-c0a0-4018-9040-f1dc0a8a3152.png)
+
+* Tips:
+1. Where convergence happens: **observing the cost function**; or **do automatic convergence test** to declare convergence if J(θ) decreases by **less than 10^{-3}** in one iteration
+2. Making sure gredient descent is working correctly: **observing the cost function**
+> If **the cost function is increasing**, the most possible matter is that **the learning rate is too large**.
+>> * For sufficiently small α, J(θ) should decrease on every iteration
+>> * If α is too small, gradient descent can be slow to converge
+>> * If α is too large, J(θ) may not decrease on every iteration==>may not converge
+
+Therefore, plot J(θ) with different α, and then pick the α that seems to cause J(θ) decrease most rapidly
