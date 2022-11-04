@@ -260,5 +260,13 @@ _2. Making sure gredient descent is working correctly: **observing the cost func
 > _**Therefore, plot J(θ) with different α, and then pick the α that seems to cause J(θ) decrease most rapidly**_
 
 ## Create new features
-Sometimes, we can create new features to get a better model
+Sometimes, we can **create new features** to get the key feature to get a better model\
 ![image](https://user-images.githubusercontent.com/78890300/199919497-7ca39e6b-347a-45a8-8716-2dfac85ee786.png)
+
+## Polynomial regression
+Sometimes, a straight line can't fit the data set well, then we can **use some polynomial functions as hypothesis** to get a better model\
+![image](https://user-images.githubusercontent.com/78890300/199925889-6fc532a5-b6c9-43c8-9139-dc8d528fa3c6.png)\
+![image](https://user-images.githubusercontent.com/78890300/199926169-d21071f1-671d-49b7-b918-3e054050532b.png)
+
+## Normal equation
+* Function: method to solve for θ analytically
