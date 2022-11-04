@@ -236,5 +236,5 @@ For convenience of notation, we have the following process: \
 ![image](https://user-images.githubusercontent.com/78890300/199875188-95d04322-70c3-4c07-a958-fbf871da4e22.png)
 * To sum up:\
 ![image](https://user-images.githubusercontent.com/78890300/199875627-46135b84-0b72-44bb-b8cf-0b428161382f.png)
-* Feature Scaling
+* Feature Scaling\
 Indea: make sure features are on a similar scale, then the gredient descents can converge more quickly\
