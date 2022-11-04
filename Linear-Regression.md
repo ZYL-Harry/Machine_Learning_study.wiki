@@ -236,8 +236,9 @@ For convenience of notation, we have the following process: \
 ![image](https://user-images.githubusercontent.com/78890300/199875188-95d04322-70c3-4c07-a958-fbf871da4e22.png)
 * To sum up:\
 ![image](https://user-images.githubusercontent.com/78890300/199875627-46135b84-0b72-44bb-b8cf-0b428161382f.png)
+
 * Feature Scaling\
-**Indea: make sure features are on a similar scale, then the gredient descents can converge more quickly**\
+**Indea: make sure features are on a similar scale, then the gredient descents can converge more quickly**
 > * If **the scale difference between the features is large**, then the related contour of the cost function will be **tall and skinny ovals**, then gradients may **oscillate back and forth** and take a long time before it converge to an optimum\
 > * Therefore, if the **feature scaling** is applied, the related contour of the cost function will **look more like circles**, then gradients may directly find **a much more direct path** to an optimum\
 ![image](https://user-images.githubusercontent.com/78890300/199907371-50aa4876-03b8-4a55-aa03-ea9149b81958.png)
@@ -245,5 +246,5 @@ For convenience of notation, we have the following process: \
 **Common method:** 
 1. **dividing by the maximum value** to get every feature into **approximately a -1≤x≤1 range**\
 ![image](https://user-images.githubusercontent.com/78890300/199909312-571b240a-846f-4667-81f4-c6c45da977b1.png)
-2. mean normalization: **subtracting the mean value** firstly, then **dividing by the maximum value** to make features have **approximately zeros mean**\
-![image](https://user-images.githubusercontent.com/78890300/199909445-44180ed4-a4be-45c8-8cde-80585b9cda19.png)
+2. mean normalization: **subtracting the mean value** firstly, then **dividing by the range of the feature values** to make features have **approximately zeros mean**\
+![image](https://user-images.githubusercontent.com/78890300/199909947-317c70b7-9fdc-4d0e-9473-266f5e07fbc8.png)
