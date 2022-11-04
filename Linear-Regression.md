@@ -287,3 +287,176 @@ Issue: if X^{T}X is non-invertible\
 Situation: 
 * redundant features(linearly dependent): delete the repeated ones
 * too many features(e.g. m≤n): delete some features; or use regularization
+
+## Exercise by python
+1. gradient descent
+1.1 plot the data set
+```
+path2 = 'D:/新建文件夹/机器学习/Machine_Learning_exercise/exercise_1/ex1data2.txt'
+data2 = pd.read_csv(path2, header=None, names=['Size', 'Bedrooms', 'Price'])
+plt.figure()
+ax2 = plt.axes(projection='3d')
+ax2.scatter(data2.loc[:, 'Size'], data2.loc[:, 'Bedrooms'], data2.loc[:, 'Price'], color='red', marker='x')
+ax2.set_xlabel('the size of the house (in square feet)')
+ax2.set_ylabel(' the number of bedrooms')
+ax2.set_zlabel('the price of the house')
+plt.show()
+```
+Output:\
+![image](https://user-images.githubusercontent.com/78890300/200059407-72f2414c-bb56-490e-9865-4ff0f2f927e7.png)
+
+1.2 Feature Normalization
+```
+data2_normalized = (data2 - data2.mean()) / data2.std()
+```
+Output:
+>    Ones      Size  Bedrooms     Price
+0      1  0.130010 -0.223675  0.475747
+1      1 -0.504190 -0.223675 -0.084074
+2      1  0.502476 -0.223675  0.228626
+3      1 -0.735723 -1.537767 -0.867025
+4      1  1.257476  1.090417  1.595389
+5      1 -0.019732  1.090417 -0.323998
+6      1 -0.587240 -0.223675 -0.204036
+7      1 -0.721881 -0.223675 -1.130948
+8      1 -0.781023 -0.223675 -1.026973
+9      1 -0.637573 -0.223675 -0.783051
+10     1 -0.076357  1.090417 -0.803053
+11     1 -0.000857 -0.223675  0.052682
+12     1 -0.139273 -0.223675 -0.083283
+13     1  3.117292  2.404508  2.874981
+14     1 -0.921956 -0.223675 -0.643896
+15     1  0.376643  1.090417  0.875619
+16     1 -0.856523 -1.537767 -0.323998
+17     1 -0.962223 -0.223675 -1.123743
+18     1  0.765468  1.090417  1.276275
+19     1  1.296484  1.090417  2.068039
+20     1 -0.294048 -0.223675 -0.699878
+21     1 -0.141790 -1.537767 -0.683083
+22     1 -0.499157 -0.223675 -0.779852
+23     1 -0.048673  1.090417 -0.643896
+24     1  2.377392 -0.223675  1.867303
+25     1 -1.133356 -0.223675 -0.723870
+26     1 -0.682873 -0.223675  0.992382
+27     1  0.661026 -0.223675  1.028370
+28     1  0.250810 -0.223675  1.076355
+29     1  0.800701 -0.223675 -0.323998
+30     1 -0.203448 -1.537767  0.075875
+31     1 -1.259189 -2.851859 -1.363666
+32     1  0.049477  1.090417 -0.204036
+33     1  1.429868 -0.223675  1.915287
+34     1 -0.238682  1.090417 -0.435962
+35     1 -0.709298 -0.223675 -0.723870
+36     1 -0.958448 -0.223675 -0.883819
+37     1  0.165243  1.090417  0.036687
+38     1  2.786350  1.090417  1.668166
+39     1  0.202993  1.090417 -0.427165
+40     1 -0.423657 -1.537767  0.224627
+41     1  0.298626 -0.223675 -0.084074
+42     1  0.712618  1.090417 -0.211234
+43     1 -1.007523 -0.223675 -0.331196
+44     1 -1.445423 -1.537767 -1.283692
+45     1 -0.187090  1.090417 -0.323998
+46     1 -1.003748 -0.223675 -0.807044
+
+1.3 Gradient Descent
+```
+def Cost_Function2(x, y, theta):
+    inner = np.power(((theta * x.T) - y.T), 2)
+    return np.sum(inner) / (2 * len(x))
+
+def Update_theta2(x, y, theta, alpha):
+    error = (theta * x.T) - y.T
+    error_sum0 = np.sum(error) / len(x)
+    error_sum1 = np.sum(error * x[:, 1]) / len(x)
+    error_sum2 = np.sum(error * x[:, 2]) / len(x)
+    # need another variable to replace θ assignment
+    temp = np.matrix(np.zeros(theta.shape))
+    temp[0, 0] = theta[0, 0] - alpha * error_sum0
+    temp[0, 1] = theta[0, 1] - alpha * error_sum1
+    temp[0, 2] = theta[0, 2] - alpha * error_sum2
+    theta = temp
+    return theta
+
+if __name__ == '__main__':
+    # add an additional first column to X and set it to all ones
+    data2_normalized.insert(0, 'Ones', 1)
+    # take the value of x[ones,population] and y[profit]
+    x2 = data2_normalized.loc[:, ['Ones', 'Size', 'Bedrooms']]
+    x2 = np.matrix(x2.values)
+    y2 = data2_normalized.loc[:, ['Price']]
+    y2 = np.matrix(y2.values)
+    # initialize theta
+    theta2 = np.matrix(np.array([0, 0, 0]))
+    # compute the cost function
+    J2 = Cost_Function2(x2, y2, theta2)
+
+    # gradient descent
+    alpha2 = 0.01
+    iterations2 = 1500
+    j2 = np.zeros((iterations2, 1))
+    theta_all2 = theta2
+    for i in range(iterations2):
+        # compute the cost function
+        j2[i] = Cost_Function2(x2, y2, theta2)
+        # update theta
+        theta2 = Update_theta2(x2, y2, theta2, alpha2)
+        theta_all2 = np.row_stack((theta_all2, theta2))
+    theta_iterations = np.delete(theta_all2, 0, 0)
+```
+Output:
+> [[-1.10815612e-16  8.84042349e-01 -5.24551809e-02]]
+
+1.4 prediction
+```
+information3 = np.matrix(np.array([1, (1650-data2.loc[:, 'Size'].mean())/data2.loc[:, 'Size'].std(), (3-data2.loc[:, 'Bedrooms'].mean())/data2.loc[:, 'Bedrooms'].std()]))
+prediction3_normalized = theta2 * information3.T
+prediction3 = prediction3_normalized * data2.loc[:, 'Price'].std() +data2.loc[:, 'Price'].mean()
+print('a price prediction for a 1650-square-foot house with 3 bedrooms is ', prediction3)
+```
+Output:
+> [[293101.15341756]]
+
+1.5 plot cost function with iterations
+```
+plt.figure()
+ii = range(iterations2)
+plt.plot(ii, j2, color='green')
+plt.xlabel('Number of iterations')
+plt.ylabel('Cost Function')
+plt.show()
+```
+Output:\
+![image](https://user-images.githubusercontent.com/78890300/200060748-11ec71e5-1240-42df-9990-b8550759cda9.png)
+
+2. normal equation
+2.1 normal equation function
+```
+def Normal_Equation(X, y):
+    theta = np.linalg.inv(X.T * X) * X.T * y
+    return theta
+```
+
+2.2 main function
+```
+if __name__ == '__main__':
+    data2.insert(0, 'Ones', 1)
+    x3 = data2.loc[:, ['Ones', 'Size', 'Bedrooms']]
+    x3 = np.matrix(x3.values)
+    y3 = data2.loc[:, ['Price']]
+    y3 = np.matrix(y3.values)
+    theta3 = Normal_Equation(x3, y3)
+```
+Output:
+> [[89597.9095428 ]
+ [  139.21067402]
+ [-8738.01911233]]
+
+2.3 prediction
+```
+information4 = np.matrix(np.array([1, 1650, 3]))
+prediction4 = theta3.T * information4.T
+print('a price prediction for a 1650-square-foot house with 3 bedrooms is ', prediction4)
+```
+Output:
+> [[293081.4643349]]
