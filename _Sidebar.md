@@ -1,13 +1,13 @@
 # Machine Learning
-* 0. Introduction
-* 1. Linear Regression
-* 2. Logistic Regression
-* 3. Neural Networks
-* 4. Machine Learning Diagnostic
-* 5. Machine Learning System Design
-* 6. Support Vector Machine
-* 7. K Means Algorithm
-* 8. Dimensionality Reduction
-* 9. Anomaly Detection
-* 10. Recommender System
-* 11. Gradient Descent
+0. [Introduction](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/0.-Introduction)
+1. [Linear Regression](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/1.-Linear-Regression)
+2. [Logistic Regression](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/2.-Logistic-Regression)
+3. [Neural Networks](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/3.-Neural-Networks)
+4. [Machine Learning Diagnostic](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/4.-Machine-Learning-Diagnostic)
+5. [Machine Learning System Design](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/5.-Machine-Learning-System-Design)
+6. [Support Vector Machine](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/6.-Support-Vector-Machine)
+7. [K Means Algorithm](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/7.-K-Means-Algorithm)
+8. [Dimensionality Reduction](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/8.-Dimentionality-Reduction)
+9. [Anomaly Detection](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/9.-Anomaly-Detection)
+10. [Recommender System](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/10.-Recommender-System)
+11. [Gradient Descent](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/11.-Gradient-Descent)
