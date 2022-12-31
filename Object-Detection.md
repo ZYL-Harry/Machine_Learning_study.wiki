@@ -30,3 +30,8 @@
 * **disadvantage:** computation
 
 ### Convolutional implementation of sliding windows
+* **Ideal:** \
+ instead of forcing us to run several propagations on several subsets of the image independently, we can **combine all these subsets into one form of computation and share a lot of computation in the regions of the image which are common**
+* **Example:**\
+ ![image](https://user-images.githubusercontent.com/78890300/210141214-2f6b1bf3-5a5a-4786-9289-6144fd053a54.png)\
+ ![image](https://user-images.githubusercontent.com/78890300/210141247-34fc11ea-23a0-4758-8a55-054fc54ae74d.png)
