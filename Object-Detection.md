@@ -19,7 +19,8 @@
 ## Sliding windows detection
 * **procedure:**\
  **step1: establish a neural network**\
- get a dataset of a specific kind of object with labels, establish a neural network and train it, then we can use the neural network to determine an image whether there is that kind of object in it\
+ a. get a dataset of a specific kind of object with labels\
+ b. establish a neural network and train it, then we can use the neural network to determine an image whether there is that kind of object in it\
  **step2: sliding windows detection**\
  a. **pick a certain size of widow**, and **put the window into the image**\
  b. **get the part of image bounded by the window**, and then **put it into the neural network** to determine whether there is that kind of object in it\
