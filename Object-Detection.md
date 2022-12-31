@@ -35,3 +35,6 @@
 * **Example:**\
  ![image](https://user-images.githubusercontent.com/78890300/210141214-2f6b1bf3-5a5a-4786-9289-6144fd053a54.png)\
  ![image](https://user-images.githubusercontent.com/78890300/210141247-34fc11ea-23a0-4758-8a55-054fc54ae74d.png)
+* **Disadvantage:** the position of the bounding box is not very accurate
+
+## Bounding box predictions
