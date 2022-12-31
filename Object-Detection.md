@@ -38,3 +38,4 @@
 * **Disadvantage:** the position of the bounding box is not very accurate
 
 ## Bounding box predictions
+### Yolo algorithm
