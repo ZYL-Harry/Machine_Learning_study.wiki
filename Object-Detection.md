@@ -12,6 +12,7 @@
 
 # Landmark detection
 * **landmark:** only care about some specific points
-* **establish a neural network and train it to find the specific points** such as the corners of the eyes, ...
+* **establish a neural network with datasets(images and labels) and train it to find the specific points** such as the corners of the eyes, ...
+* **application:** face detection, pose detection, computer graphics
 
 # 
