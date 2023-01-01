@@ -44,7 +44,7 @@
 * **Process:**\
  1.divide the image into m grid cells\
  2.for each grid cell, get a label y(8 dimension)---one object is only assigned to one of the grid cells\
- 3.with an input image X(w*h*3), we can use our neural network to get an ouput Y(m*m*8)
+ 3.then, with an input image X(w*h*3), we can use our neural network to get an ouput Y(m*m*8)
  ![image](https://user-images.githubusercontent.com/78890300/210159220-adf5f816-b349-4aef-a9da-e2a385bee9eb.png)
 * **Specify the boudning boxes:**\
  1.from the neural network, get output(m*m*8), which tells **whether there is the object in that grid cell**\
@@ -72,5 +72,6 @@
 ### Anchor boxes
 * **Problem:** face overlapping objects
 * **Method:**\
- 1.pre-define several different shapes called "anchor boxes"
+ 1.pre-define several different shapes called "anchor boxes"\
+ ![image](https://user-images.githubusercontent.com/78890300/210160585-0d1fd7e6-a439-4240-8745-19eeb46e9e57.png)
  2.
