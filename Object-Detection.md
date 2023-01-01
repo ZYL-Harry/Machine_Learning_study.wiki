@@ -39,3 +39,13 @@
 
 ## Bounding box predictions
 ### Yolo algorithm
+* **Process:**\
+ 1.divide the image into m grid cell\
+ 2.for each grid cell, get a label y(8 dimension)---one object is only assigned to one of the grid cells\
+ 3.with an input image X(w*h*3), we can use our neural network to get an ouput Y(m*m*8)
+ ![image](https://user-images.githubusercontent.com/78890300/210159220-adf5f816-b349-4aef-a9da-e2a385bee9eb.png)
+## Intersection over union(IoU)
+* **function:** a measure of the overclap between two bounding boxes
+* **formula:**\
+ ![image](https://user-images.githubusercontent.com/78890300/210159538-6142c060-eb4a-45c2-be40-8ae01e76ad13.png)
+* **"Correct" if IoU ≥ 0.5(common threshold)**
