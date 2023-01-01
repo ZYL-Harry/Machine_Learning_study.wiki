@@ -2,7 +2,8 @@
 
 # Object localization
 * **Traning set contains:**\
-  **labels** and **bounding boxes(containing bx(x-coordinate of the center point), by(y-coordinate of the center point), bh(height), bw(width))**\
+  **classification**\
+ **bounding boxes(containing bx(x-coordinate of the center point), by(y-coordinate of the center point), bh(height), bw(width))**\
  Example:\
  ![db0578be100adfb32893854389acc29](https://user-images.githubusercontent.com/78890300/210137325-ca5e0bcf-e85c-4c63-9a77-c02e19deb164.jpg)
 * **The target label y:**\
@@ -18,10 +19,10 @@
 # Object detection
 ## Sliding windows detection
 * **procedure:**\
- **step1: establish a neural network**\
+ **step1: learning---establish a neural network**\
  a. get a dataset of a specific kind of object with labels\
  b. establish a neural network and train it, then we can use the neural network to determine an image whether there is that kind of object in it\
- **step2: sliding windows detection**\
+ **step2: prediction---sliding windows detection**\
  a. **pick a certain size of widow**, and **put the window into the image**\
  b. **get the part of image bounded by the window**, and then **put it into the neural network** to determine whether there is that kind of object in it\
  c. **shift the window with a specific stride to bound another part of image**, and then **put it into the neural network** to determine whether there is that kind of object in it\
@@ -38,14 +39,38 @@
 * **Disadvantage:** the position of the bounding box is not very accurate
 
 ## Bounding box predictions
+* **Priority:** get a trained neural network of the objects
 ### Yolo algorithm
 * **Process:**\
- 1.divide the image into m grid cell\
+ 1.divide the image into m grid cells\
  2.for each grid cell, get a label y(8 dimension)---one object is only assigned to one of the grid cells\
  3.with an input image X(w*h*3), we can use our neural network to get an ouput Y(m*m*8)
  ![image](https://user-images.githubusercontent.com/78890300/210159220-adf5f816-b349-4aef-a9da-e2a385bee9eb.png)
-## Intersection over union(IoU)
+* **Specify the boudning boxes:**\
+ 1.from the neural network, get output(m*m*8), which tells **whether there is the object in that grid cell**\
+ 2.for each output(1*1*8), if there is the object, we can **get a bounding box(a rectangle with the predicted parameters bx, by, bh, bw)**\
+ ![image](https://user-images.githubusercontent.com/78890300/210160515-557a81e4-7a63-46b9-94f2-af45b63377c3.png)
+* There are several ways to make Yolo algorithm perform better
+
+### Intersection over union(IoU)
 * **function:** a measure of the overclap between two bounding boxes
 * **formula:**\
  ![image](https://user-images.githubusercontent.com/78890300/210159538-6142c060-eb4a-45c2-be40-8ae01e76ad13.png)
 * **"Correct" if IoU ≥ 0.5(common threshold)**
+
+### Non-max suppression
+* **Process:**\
+ 1.get all the bounding boxes that have the probability to be the ground truth\
+ 2.compute the IoU of each boudning box as the probability to be the ground truth\
+ 3.pick the bounding boxes with the maxial probability\
+ 4.discard the bounding boxes with IoU≥0.5\
+ 5.remaining those low IoU ones for the other object detection\
+* **Concept:** **output** the **maximal** probability classifications, but **suppress** the close-by ones that are **non-maximal**
+* **Example:**\
+ ![image](https://user-images.githubusercontent.com/78890300/210159760-a91b6452-35b3-411b-8baa-5ad65174541f.png)
+
+### Anchor boxes
+* **Problem:** face overlapping objects
+* **Method:**\
+ 1.pre-define several different shapes called "anchor boxes"
+ 2.
