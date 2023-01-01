@@ -92,3 +92,20 @@
  ![image](https://user-images.githubusercontent.com/78890300/210163237-80bce6cf-a084-48c8-b14b-c72f2e470da1.png)
 
 ## Regions with Convolutional Neural Network(R-CNN)
+![image](https://user-images.githubusercontent.com/78890300/210164121-952c24f0-6b7c-44d2-a251-34f8f2490ae0.png)\
+![image](https://user-images.githubusercontent.com/78890300/210164188-ba980c2b-356e-4d9d-9777-81b6c33bcf71.png)
+
+# Sematic segmentation
+## Object detection VS. Semantic segmentation
+![image](https://user-images.githubusercontent.com/78890300/210164352-6be1c7d3-c6cb-4178-857d-9deec5c17171.png)
+
+## Learning
+![image](https://user-images.githubusercontent.com/78890300/210164524-308e0a1e-3b1c-4a61-9777-31f738555ac5.png)\
+![image](https://user-images.githubusercontent.com/78890300/210164594-21190e6a-ebd6-4c29-9412-9bd83afb94fb.png)
+
+### Transpose convolutions
+
+
+
+
+
