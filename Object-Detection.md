@@ -39,12 +39,13 @@
 * **Disadvantage:** the position of the bounding box is not very accurate
 
 ## Bounding box predictions
-* **Priority:** get a trained neural network of the objects
+* **Priority:** get a trained neural network of the objects, when training the neural network, the training label y is like the one in "Object localization"
+
 ### Yolo algorithm
 * **Process:**\
  1.divide the image into m grid cells\
  2.for each grid cell, get a label y(8 dimension)---one object is only assigned to one of the grid cells\
- 3.then, with an input image X(w*h*3), we can use our neural network to get an ouput Y(m*m*8)
+ 3.then, with an input image X(w*h*3), we can use our neural network to get **an ouput Y(m*m*8)**
  ![image](https://user-images.githubusercontent.com/78890300/210159220-adf5f816-b349-4aef-a9da-e2a385bee9eb.png)
 * **Specify the boudning boxes:**\
  1.from the neural network, get output(m*m*8), which tells **whether there is the object in that grid cell**\
