@@ -21,7 +21,7 @@
 * **procedure:**\
  **step1: learning---establish a neural network**\
  a. get a dataset of a specific kind of object with labels\
- b. establish a neural network and train it, then we can use the neural network to determine an image whether there is that kind of object in it\
+ b. establish a neural network(the output's shape is (1 * 1 * 1)) and train it, then we can use the neural network to determine an image whether there is that kind of object in it\
  **step2: prediction---sliding windows detection**\
  a. **pick a certain size of widow**, and **put the window into the image**\
  b. **get the part of image bounded by the window**, and then **put it into the neural network** to determine whether there is that kind of object in it\
@@ -39,12 +39,12 @@
 * **Disadvantage:** the position of the bounding box is not very accurate
 
 ## Bounding box predictions
-* **Priority:** get a trained neural network of the objects, when training the neural network, the training label y is like the one in "Object localization"
+* **Priority:** get a trained neural network of the objects, whose output's shape is **(m * m * 8)**
 
 ### Yolo algorithm
 * **Process:**\
  1.divide the image into m grid cells\
- 2.for each grid cell, get a label y(8 dimension)---one object is only assigned to one of the grid cells\
+ 2.for each grid cell, get a label y(8 dimension)---one object is only assigned to one of the grid cells(each object in training image is assigned to the grid cell that contains that object's midpoint)\
  3.then, with an input image X(w * h * 3), we can use our neural network to get **an ouput Y(m * m * 8)**
  ![image](https://user-images.githubusercontent.com/78890300/210159220-adf5f816-b349-4aef-a9da-e2a385bee9eb.png)
 * **Specify the boudning boxes:**\
@@ -71,8 +71,9 @@
  ![image](https://user-images.githubusercontent.com/78890300/210159760-a91b6452-35b3-411b-8baa-5ad65174541f.png)
 
 ### Anchor boxes
-* **Problem:** face overlapping objects
+* **Problem:** face overlapping objects(their midpoints are in the same grid cell)
 * **Method:**\
- 1.pre-define several different shapes called "anchor boxes"\
+ 1.pre-define k different shapes called "anchor boxes", then the output of the neural network's shape is (m * m * k)\
  ![image](https://user-images.githubusercontent.com/78890300/210160585-0d1fd7e6-a439-4240-8745-19eeb46e9e57.png)
- 2.
+ 2.each object in training image is assigned to the grid cell that contains object's midpoint and anchor box for the grid cell with the highest IoU
+
