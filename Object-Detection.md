@@ -38,10 +38,10 @@
  ![image](https://user-images.githubusercontent.com/78890300/210141247-34fc11ea-23a0-4758-8a55-054fc54ae74d.png)
 * **Disadvantage:** the position of the bounding box is not very accurate
 
-## Bounding box predictions
+## Yolo object detection algorithm
 * **Priority:** get a trained neural network of the objects, whose output's shape is **(m * m * 8)**
 
-### Yolo algorithm
+### boudning box predictions
 * **Process:**\
  1.divide the image into m grid cells\
  2.for each grid cell, get a label y(8 dimension)---one object is only assigned to one of the grid cells(each object in training image is assigned to the grid cell that contains that object's midpoint)\
@@ -76,4 +76,18 @@
  1.pre-define k different shapes called "anchor boxes", then the output of the neural network's shape is (m * m * k)\
  ![image](https://user-images.githubusercontent.com/78890300/210160585-0d1fd7e6-a439-4240-8745-19eeb46e9e57.png)
  2.each object in training image is assigned to the grid cell that contains object's midpoint and anchor box for the grid cell with the highest IoU
+
+### the entire Yolo object detection algorithm
+* **Training set:**\
+ **Input:** image with label y produced manually\
+ **Output:** y = [pc, bx, by, bh, bw, c1, c2, c3, ...(other anchors)]\
+ _The shape of the output: {num_grid_cell_width} * {num_grid_cell_height} * {num_anchors} * {8:original dimension of label y}_\
+ ![image](https://user-images.githubusercontent.com/78890300/210163023-c3cbcac6-0d1e-43d2-b4b7-9280ef2b2803.png)
+* **Making predictions:**\
+ ![image](https://user-images.githubusercontent.com/78890300/210163046-5358a41a-55b4-4f35-89c5-f3724533296c.png)
+* **Outputting the non-max suppressed outputs:**\
+ 1.For each grid cell, get two predicted boudning boxes\
+ 2.Get rid of low probability predictions\
+ 3.For each class, use non-max suppression to generate final predictions\
+ ![image](https://user-images.githubusercontent.com/78890300/210163237-80bce6cf-a084-48c8-b14b-c72f2e470da1.png)
 
