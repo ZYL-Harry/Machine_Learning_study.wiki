@@ -16,3 +16,4 @@
 # Deep Learning
 
 # Contrastive Learning
+1. [InfoNCE Loss](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/1.-InfoNCE-Loss)
