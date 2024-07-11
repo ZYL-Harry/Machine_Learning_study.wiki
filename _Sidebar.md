@@ -14,3 +14,5 @@
 11. [Gradient Descent](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/11.-Gradient-Descent)
 
 # Deep Learning
+
+# Contrastive Learning
