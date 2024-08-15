@@ -16,6 +16,7 @@ Given data _X_ and latent feature _Z_, an invertible mapping _f: X→Z_, which i
   As **the latent _Z_ is a normalized Gaussian distribution**, this method is called "Normalizing flow". By the way, in FlowGMM, the amount of flow _K_ is 1.
 
 ## FlowGMM
+### Maximum object
 As the latent _Z_ is a Gaussian distribution as \
 ![](https://imgos.cn/2024/08/15/66bdf28ac47bd.png) \
 The likelihood for labeled data and unlabeled data are calculated respectively:
