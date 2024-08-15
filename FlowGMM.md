@@ -29,4 +29,4 @@ Then, the object is to maximize: \
 ![](https://imgos.cn/2024/08/15/66bdfc176c9c4.png)
 
 ## Code
-* Official code: [https:// github.com/izmailovpavel/flowgmm](https:// github.com/izmailovpavel/flowgmm)
+* Official code: [https://github.com/izmailovpavel/flowgmm](https://github.com/izmailovpavel/flowgmm)
