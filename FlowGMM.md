@@ -7,7 +7,7 @@
   > Detailed proof: [https://0809zheng.github.io/2022/04/30/variable.html](https://0809zheng.github.io/2022/04/30/variable.html)
 * Parameterize likelihood as flow: \
   To maximize the likelihood p(x) as shown above \
-  ![](https://imgos.cn/2024/08/15/66bdde3e968d5.png)
+  ![](https://imgos.cn/2024/08/15/66bdde3e968d5.png) \
   First, take the log of both sides and get \
   
   
