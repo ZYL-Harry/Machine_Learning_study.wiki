@@ -23,5 +23,7 @@ The likelihood for labeled data and unlabeled data are calculated respectively:
   ![](https://imgos.cn/2024/08/15/66bdf13b858de.png)
   * For unlabeled data, \
   ![](https://imgos.cn/2024/08/15/66bdf8d35aebe.png)
+Then, the object is to maximize: \
+![](https://imgos.cn/2024/08/15/66bdfc176c9c4.png)
 
 ## Code
