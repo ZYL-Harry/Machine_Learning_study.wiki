@@ -16,9 +16,9 @@ Given data _X_ and latent feature _Z_, an invertible mapping _f: X→Z_, which i
   As **the latent Z is a normalized Gaussian distribution**, this method is called "Normalizing flow". By the way, in FlowGMM, the amount of flow _K_ is 1.
 
 ## FlowGMM
-* For labeled data,
+* For labeled data, \
 ![](https://imgos.cn/2024/08/15/66bdf13b858de.png)
-* For unlabeled data,
+* For unlabeled data, \
 
 
 ## Code
