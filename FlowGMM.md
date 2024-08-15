@@ -12,7 +12,8 @@ Given data _X_ and latent feature _Z_, an invertible mapping _f: X→Z_, which i
   ![](https://imgos.cn/2024/08/15/66bdde3e968d5.png) \
   First, take the log of both sides and get \
   ![](https://imgos.cn/2024/08/15/66bde881e8d41.png) \
-  In FlowGMM, the amount of flow _K_ is 1.
+  This setting allows us to directly train the model via maximum likelihood as we can compute the log marginal likelihood exactly.
+  As the latent Z is a normalized Gaussian distribution, this method is called "Normalizing flow". By the way, in FlowGMM, the amount of flow _K_ is 1.
 
 ## FlowGMM
 
