@@ -9,7 +9,7 @@
   To maximize the likelihood p(x) as shown above \
   ![](https://imgos.cn/2024/08/15/66bdde3e968d5.png) \
   First, take the log of both sides and get \
-  ![](https://imgos.cn/2024/08/15/66bde621d30c6.png)
+  ![](https://imgos.cn/2024/08/15/66bde881e8d41.png)
   
 
 ## FlowGMM
