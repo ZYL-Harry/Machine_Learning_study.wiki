@@ -13,12 +13,15 @@ Given data _X_ and latent feature _Z_, an invertible mapping _f: X→Z_, which i
   First, take the log of both sides and get \
   ![](https://imgos.cn/2024/08/15/66bde881e8d41.png) \
   This setting allows us to **directly train the model via maximum likelihood** as we can compute the log marginal likelihood exactly. \
-  As **the latent Z is a normalized Gaussian distribution**, this method is called "Normalizing flow". By the way, in FlowGMM, the amount of flow _K_ is 1.
+  As **the latent _Z_ is a normalized Gaussian distribution**, this method is called "Normalizing flow". By the way, in FlowGMM, the amount of flow _K_ is 1.
 
 ## FlowGMM
-* For labeled data, \
-![](https://imgos.cn/2024/08/15/66bdf13b858de.png)
-* For unlabeled data, \
-
+As the latent _Z_ is a Gaussian distribution as \
+![](https://imgos.cn/2024/08/15/66bdf28ac47bd.png) \
+The likelihood for labeled data and unlabeled data are calculated respectively:
+  * For labeled data, \
+  ![](https://imgos.cn/2024/08/15/66bdf13b858de.png)
+  * For unlabeled data, \
+  ![](https://imgos.cn/2024/08/15/66bdf8d35aebe.png)
 
 ## Code
