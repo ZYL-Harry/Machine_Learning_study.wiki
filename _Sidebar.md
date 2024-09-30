@@ -23,3 +23,6 @@
 
 # Semi-supervised Learning
 1. [FlowGMM](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/FlowGMM)
+
+# Domain generalization
+1. [Causal representation learning](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Causal-representation-learning)
