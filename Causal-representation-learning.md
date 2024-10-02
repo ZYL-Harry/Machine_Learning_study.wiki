@@ -2,7 +2,7 @@
 
 # Causal representation learning
 * Paper: [Towards Causal Representation Learning](https://arxiv.org/abs/2102.11107#:~:text=A%20central%20problem%20for%20AI%20and%20causality%20is,%20thus,%20causal)
-* Goal: discover high-level causal variables (a representation (partially) exposing the unknown causal structure, which variables describe the system and their relations) from low-level and high-dimensional observations.
+* Goal: discover high-level causal variables (a representation (partially) exposing the unknown causal structure, which variables describe the system and their relations) from high-dimensional and low-level observations.
 
 # Invariant risk minimization (IRM)
 * Paper: [Invariant Risk Minimization](https://arxiv.org/abs/1907.02893)
