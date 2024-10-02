@@ -19,7 +19,7 @@
 1. [InfoNCE Loss](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/1.-InfoNCE-Loss)
 2. [Contrastive learning and related variants](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/2.-Contrastive-learning-and-related-variants)
 3. [Clustering methods](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/3.-Clustering-methods)
-4. [Generative adversarial network](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Generative-Adversarial-Networks)
+4. [Generative adversarial network](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Generative-Adversarial-Network)
 5. [Autoencoder and related variants](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/4.-Autoencoder-and-related-variants)
 6. [Normalizing flow](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Normalizing-flow)
 
