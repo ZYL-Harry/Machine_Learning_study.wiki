@@ -30,7 +30,7 @@
   In this version, Φ becomes the entire invariant predictor, and ω =1.0 is a scalar and fixed "dummy" classifier. The theoretical process for IRMv1 is stated as follows: 
   > **Step 1: translate IRM into the penalized loss** \
   > ![](https://s2.loli.net/2024/10/03/UoSunkzrP2J6yOT.png) \
-  > **Step 2:** assume ω as a linear-least squares regression and design the penalty** \
+  > **Step 2: assume ω as a linear-least squares regression and design the penalty** \
   > ![](https://s2.loli.net/2024/10/03/L8OguIXkv39yn1M.png) \
   > Then, choose a simple penalty based on discrepancy between classifiers of each environment and the optimal one: \
   > ![](https://s2.loli.net/2024/10/03/QYcqr54dfptiOeH.png) \
