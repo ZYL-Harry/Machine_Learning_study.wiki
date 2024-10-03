@@ -42,7 +42,14 @@
   > &ensp;&ensp;&ensp;Then, the relaxed version of IRM becomes: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/9QlSJPwNbTZrg84.png) \
   > **Step 4: set fixed classifier to monitor invariance** \
-  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/vXQb6cdk4ETqGNi.png)
+  > &ensp;&ensp;&ensp;The authors proposed theorem 4 to support that any linear invariant predictor can be decomposed as linear data representations of different ranks. \
+  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/T1dh8cX9ZfNeUgH.png) \
+  > &ensp;&ensp;&ensp;To simplify the problem, ω is set to be fixed scalar 1.0, and then the optimization object becomes: \
+  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/vXQb6cdk4ETqGNi.png) \
+  > **Step 5: extend to general loss** \
+  > &ensp;&ensp;&ensp;Using the penalty obtained in Step 2, the general function of loss can be written as: \
+  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/kZWGHix6hdvwptC.png)
+  
 
 # Structured representation
 * Paper: [Structure by Architecture: Structured Representations without Regularization](https://arxiv.org/abs/2006.07796#:~:text=We%20design%20a%20novel%20autoencoder%20architecture%20capable%20of%20learning%20a)
