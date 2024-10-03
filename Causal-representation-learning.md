@@ -21,8 +21,7 @@
 * Constrained optimization problem: \
   The formal goal can be achieved with two steps: \
   &ensp; 1: Mind for **the data representation Φ** to predict well; \
-  &ensp; 2: Elicit **an invariant predictor ω** among the useful representations. 
-
+  &ensp; 2: Elicit **an invariant predictor ω** among the useful representations. \
   Then, the constrained optimization problem is to **minimize empirical risk but subject to invariant predictors**, which can be stated as: \
     ![](https://s2.loli.net/2024/10/03/hOUMEzSjni7Pb8X.png) \
   As this formulation of IRM is a hard solved bi-leveled optimization problem, then it need to be instantiate into some practical version.
