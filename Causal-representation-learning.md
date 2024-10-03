@@ -41,8 +41,8 @@
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/UdFDuwE9IBJmAcr.png) \
   > &ensp;&ensp;&ensp;Then, the relaxed version of IRM becomes: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/lfI9kumB1YKg4Vj.png) \
-  > **Step 4: set fixed classifier to monitor invariance**
-  
+  > **Step 4: set fixed classifier to monitor invariance** \
+  > &ensp;&ensp;&ensp;![2024-10-03 164936.png](https://s2.loli.net/2024/10/03/vXQb6cdk4ETqGNi.png)
 
 # Structured representation
 * Paper: [Structure by Architecture: Structured Representations without Regularization](https://arxiv.org/abs/2006.07796#:~:text=We%20design%20a%20novel%20autoencoder%20architecture%20capable%20of%20learning%20a)
