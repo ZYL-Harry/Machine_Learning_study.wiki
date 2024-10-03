@@ -27,4 +27,5 @@
 1. [FlowGMM](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/FlowGMM)
 
 # Domain generalization
-1. [Causal representation learning](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Causal-representation-learning)
+1. [Generalization theory](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Generalization-Theory)
+2. [Causal representation learning](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Causal-representation-learning)
