@@ -27,9 +27,16 @@
   As this formulation of IRM is a hard solved bi-leveled optimization problem, then it need to be instantiate into some practical version.
 * IRMv1: \
   ![](https://s2.loli.net/2024/10/03/IxciJq4daMkFuwB.png) \
-  In this version, Φ becomes the entire invariant predictor, and ω =1.0 is a scalar and fixed "dummy" classifier. The theoretical process for IRMv1 is stated as follows: \
-  &ensp; Step 1: translate IRM into the penalized loss: \
-  &ensp; ![](https://s2.loli.net/2024/10/03/UoSunkzrP2J6yOT.png)
+  In this version, Φ becomes the entire invariant predictor, and ω =1.0 is a scalar and fixed "dummy" classifier. The theoretical process for IRMv1 is stated as follows: 
+  > &ensp; Step 1: translate IRM into the penalized loss: \
+  > &ensp; ![](https://s2.loli.net/2024/10/03/UoSunkzrP2J6yOT.png) \
+  > &ensp; Step 2: assume ω as a linear-least squares regression as \
+  > &ensp; ![](https://s2.loli.net/2024/10/03/L8OguIXkv39yn1M.png) \
+  > &ensp; Then, choose a simple penalty based on discrepancy between classifiers of each environment and the optimal one: \
+  > &ensp; ![](https://s2.loli.net/2024/10/03/QYcqr54dfptiOeH.png) \
+  > &ensp; As the existence of matrix inversion, this penalty results in a discontinuous case. Therefore, multiplying both sides to construct a new version: \
+  > &ensp; ![](https://s2.loli.net/2024/10/03/i9e7Nc5Z8mqB3Cn.png)
+
 
 # Structured representation
 * Paper: [Structure by Architecture: Structured Representations without Regularization](https://arxiv.org/abs/2006.07796#:~:text=We%20design%20a%20novel%20autoencoder%20architecture%20capable%20of%20learning%20a)
