@@ -40,7 +40,7 @@
   > &ensp;&ensp;&ensp;Due to the problem of over-parameterization, rewriting the invariant predictor with an invertible mapping Ψ as: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/UdFDuwE9IBJmAcr.png) \
   > &ensp;&ensp;&ensp;Then, the relaxed version of IRM becomes: \
-  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/lfI9kumB1YKg4Vj.png) \
+  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/9QlSJPwNbTZrg84.png) \
   > **Step 4: set fixed classifier to monitor invariance** \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/vXQb6cdk4ETqGNi.png)
 
