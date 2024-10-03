@@ -35,7 +35,7 @@
   > Then, choose a simple penalty based on discrepancy between classifiers of each environment and the optimal one: \
   > ![](https://s2.loli.net/2024/10/03/QYcqr54dfptiOeH.png) \
   > As the existence of matrix inversion, this penalty results in a discontinuous case. Therefore, multiplying both sides to construct a new version: \
-  > ![](https://s2.loli.net/2024/10/03/i9e7Nc5Z8mqB3Cn.png)
+  > ![](https://s2.loli.net/2024/10/03/i9e7Nc5Z8mqB3Cn.png) \
   > **Step 3:** fixing the linear classifier ω
 
 
