@@ -26,7 +26,7 @@
   Then, the constrained optimization problem is to **minimize empirical risk but subject to invariant predictors**, which can be stated as: \
     ![](https://s2.loli.net/2024/10/03/hOUMEzSjni7Pb8X.png) \
   As this formulation of IRM is a hard solved bi-leveled optimization problem, then it need to be instantiate into some practical version.
-* IRMv1: 
+* IRMv1: \
   ![](https://s2.loli.net/2024/10/03/IxciJq4daMkFuwB.png) \
   In this version, Φ becomes the entire invariant predictor, and ω =1.0 is a scalar and fixed "dummy" classifier. The theoretical process for IRMv1 is stated as follows: \
   &ensp; Step 1: translate IRM into the penalized loss: \
