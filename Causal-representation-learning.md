@@ -15,7 +15,22 @@
 * Goal: learn a predictor Y ≈ f(x) to minimize the maximum loss of the predictor in all environments \
   ![](https://s2.loli.net/2024/10/02/s8f1QVYnXh2uc6O.png)
 ## IRM formulation
+* Formal goal: \
+  ![](https://s2.loli.net/2024/10/03/NAjMslPfOUhWqm4.png) \
+  This thought searching for invariance clarifies common **induction methods** in science.
+* Constrained optimization problem: \
+  The formal goal can be achieved with two steps: \
+  &ensp; 1: Mind for **the data representation Φ** to predict well; \
+  &ensp; 2: Elicit **an invariant predictor ω** among the useful representations. 
 
+  Then, the constrained optimization problem is to **minimize empirical risk but subject to invariant predictors**, which can be stated as: \
+    ![](https://s2.loli.net/2024/10/03/hOUMEzSjni7Pb8X.png) \
+  As this formulation of IRM is a hard solved bi-leveled optimization problem, then it need to be instantiate into some practical version.
+* IRMv1: 
+  ![](https://s2.loli.net/2024/10/03/IxciJq4daMkFuwB.png) \
+  In this version, Φ becomes the entire invariant predictor, and ω =1.0 is a scalar and fixed "dummy" classifier. The theoretical process for IRMv1 is stated as follows: \
+  &ensp; Step 1: translate IRM into the penalized loss: \
+  &ensp; ![](https://s2.loli.net/2024/10/03/UoSunkzrP2J6yOT.png)
 
 # Structured representation
 * Paper: [Structure by Architecture: Structured Representations without Regularization](https://arxiv.org/abs/2006.07796#:~:text=We%20design%20a%20novel%20autoencoder%20architecture%20capable%20of%20learning%20a)
