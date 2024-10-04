@@ -8,7 +8,7 @@
 * Paper: [Invariant Risk Minimization](https://arxiv.org/abs/1907.02893)
 * A side point: mixing and shuffling dataset from different environment can discard what information is stable across training environments. 
   > Shuffling is used to make the distribution of training data and test data similar based on the i.i.d. assumption of machine learning, but when collecting data from different environment (not i.i.d.) and mixing them to receive a big dataset and shuffling them when training, we destroy how the data distribution changes across data sources.
-* IRM principle: To learn invariances across environments, ﬁnd a data representation such that the optimal classiﬁer on top of that representation matches for all environments.
+* **IRM principle:** _To learn invariances across environments, ﬁnd a data representation such that the optimal classiﬁer on top of that representation matches for all environments._
 ## Basic formulation of the problem
 * Datasets: \
   ![](https://s2.loli.net/2024/10/02/mfjZHcK81V9qnS4.png)
