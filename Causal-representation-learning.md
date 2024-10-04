@@ -52,6 +52,15 @@
   > **Step 5: extend to general loss** \
   > &ensp;&ensp;&ensp;Using the penalty obtained in Step 2, the general function of loss can be written as: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/kZWGHix6hdvwptC.png)
+
+# The risks of invariant risk minimization
+* Paper: [The Risks of Invariant Risk Minimization](https://arxiv.org/abs/2010.05761#:~:text=Recently,%20Arjovsky%20et%20al.%20(2019)%20proposed%20Invariant%20Risk%20Minimization%20(IRM),)
+
+# Invariance Principle Meets Information Bottleneck for Out-of-Distribution Generalization (IB-IRM)
+* Paper: [Invariance Principle Meets Information Bottleneck for Out-of-Distribution Generalization](https://arxiv.org/abs/2106.06607v2)
+
+# Bayesian Invariant Risk Minimization (BayesionIRM)
+* Paper: [Bayesian Invariant Risk Minimization](https://ieeexplore.ieee.org/document/9878543)
   
 # Sparse invariant risk minimization (SparseIRM)
 * Paper: [Sparse Invariant Risk Minimization](https://proceedings.mlr.press/v162/zhou22e.html#:~:text=In%20this%20paper,%20we%20propose%20a%20simple%20yet%20effective%20paradigm)
