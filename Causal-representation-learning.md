@@ -11,6 +11,7 @@
   
   **This side point motivates that each environment should be considered separately.**
 * **IRM principle:** _To learn invariances across environments, ﬁnd a data representation such that the optimal classiﬁer on top of that representation matches for all environments._
+* Assumption: the data from all the environments share the same underlying structural equation model.
 ## Basic formulation of the problem
 * Datasets: \
   ![](https://s2.loli.net/2024/10/02/mfjZHcK81V9qnS4.png)
