@@ -46,16 +46,18 @@
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/9QlSJPwNbTZrg84.png) \
   > **Step 4: set fixed classifier to monitor invariance** \
   > &ensp;&ensp;&ensp;The authors supposed \
-  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/04/N26dsjiJY3ufhIG.png)\
+  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/04/wexyC1HQiJsPl72.png) \
   > &ensp;&ensp;&ensp;Then, they proposed theorem 4 as \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/T1dh8cX9ZfNeUgH.png) \
   > &ensp;&ensp;&ensp;Proof: \
   > &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/04/g9BGMcQrA1uDhNZ.png) \
-  > &ensp;&ensp;&ensp;From theorem 4, the dimension of classifier ω is unspecified and is selected with the dimension of representation Φ. Then, to simplify the problem, ω is set to be fixed scalar 1.0, and then the optimization object becomes: \
+  > &ensp;&ensp;&ensp;From theorem 4, the dimension of classifier ω is unspecified and is selected with the dimension of representation Φ. Then, to simplify the problem, ω is set to be fixed scalar 1.0, and the optimization object becomes: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/vXQb6cdk4ETqGNi.png) \
   > **Step 5: extend to general loss** \
   > &ensp;&ensp;&ensp;Using the penalty obtained in Step 2, the general function of loss can be written as: \
-  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/kZWGHix6hdvwptC.png)
+  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/kZWGHix6hdvwptC.png) \
+  > &ensp;&ensp;&ensp;Proof: \
+  > &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/05/RAXoUJr8FHsPxtj.png)
 
 # The risks of invariant risk minimization
 * Paper: [The Risks of Invariant Risk Minimization](https://arxiv.org/abs/2010.05761#:~:text=Recently,%20Arjovsky%20et%20al.%20(2019)%20proposed%20Invariant%20Risk%20Minimization%20(IRM),)
