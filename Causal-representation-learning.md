@@ -59,7 +59,7 @@
 # Information bottleneck for invariant risk minimization (IB-IRM)
 * Paper: [Invariance Principle Meets Information Bottleneck for Out-of-Distribution Generalization](https://arxiv.org/abs/2106.06607v2)
 
-# Bayesian Invariant Risk Minimization (BayesionIRM)
+# Bayesian invariant risk minimization (BayesionIRM)
 * Paper: [Bayesian Invariant Risk Minimization](https://ieeexplore.ieee.org/document/9878543)
   
 # Sparse invariant risk minimization (SparseIRM)
