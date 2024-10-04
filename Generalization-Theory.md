@@ -1,3 +1,3 @@
-# Empirical Risk Minimization
+# Empirical risk minimization
 
 # Over-parameterization
