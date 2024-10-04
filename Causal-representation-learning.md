@@ -37,7 +37,7 @@
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/L8OguIXkv39yn1M.png) \
   > &ensp;&ensp;&ensp;Then, choose a simple penalty based on discrepancy between classifiers of each environment and the optimal one: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/QYcqr54dfptiOeH.png) \
-  > &ensp;&ensp;&ensp;As the existence of matrix inversion, this penalty results in a discontinuous case. Therefore, multiplying both sides to construct a new version: \
+  > &ensp;&ensp;&ensp;However, as the existence of matrix inversion in the explicit solution of ω, this penalty results in a discontinuous case. Therefore, it can be simplified by multiplying both sides to construct a new version: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/i9e7Nc5Z8mqB3Cn.png) \
   > **Step 3: fix the linear classifier ω with an invertible mapping** \
   > &ensp;&ensp;&ensp;Due to the problem of over-parameterization [[details](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Generalization-Theory#over-parameterization)], rewriting the invariant predictor with an invertible mapping Ψ as: \
