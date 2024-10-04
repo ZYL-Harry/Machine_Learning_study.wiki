@@ -45,9 +45,13 @@
   > &ensp;&ensp;&ensp;Then, the relaxed version of IRM becomes: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/9QlSJPwNbTZrg84.png) \
   > **Step 4: set fixed classifier to monitor invariance** \
-  > &ensp;&ensp;&ensp;The authors proposed theorem 4 to support that any linear invariant predictor can be decomposed as linear data representations of different ranks. \
+  > &ensp;&ensp;&ensp;The authors supposed \
+  > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/04/N26dsjiJY3ufhIG.png)\
+  > &ensp;&ensp;&ensp;Then, they proposed theorem 4 as \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/T1dh8cX9ZfNeUgH.png) \
-  > &ensp;&ensp;&ensp;To simplify the problem, ω is set to be fixed scalar 1.0, and then the optimization object becomes: \
+  > &ensp;&ensp;&ensp;Proof: \
+  > &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/04/g9BGMcQrA1uDhNZ.png) \
+  > &ensp;&ensp;&ensp;From theorem 4, the dimension of classifier ω is unspecified and is selected with the dimension of representation Φ. Then, to simplify the problem, ω is set to be fixed scalar 1.0, and then the optimization object becomes: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/vXQb6cdk4ETqGNi.png) \
   > **Step 5: extend to general loss** \
   > &ensp;&ensp;&ensp;Using the penalty obtained in Step 2, the general function of loss can be written as: \
