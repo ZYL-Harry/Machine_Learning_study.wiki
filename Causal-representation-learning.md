@@ -40,7 +40,7 @@
   > &ensp;&ensp;&ensp;However, as the existence of matrix inversion in the explicit solution of ω, this penalty results in a discontinuous case. Therefore, it can be simplified by multiplying both sides to construct a new version: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/i9e7Nc5Z8mqB3Cn.png) \
   > **Step 3: fix the linear classifier ω with an invertible mapping** \
-  > &ensp;&ensp;&ensp;Due to the problem of over-parameterization [[details](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Generalization-Theory#over-parameterization)], rewriting the invariant predictor with an invertible mapping Ψ as: \
+  > &ensp;&ensp;&ensp;Due to the problem of over-parameterization, rewriting the invariant predictor with an invertible mapping Ψ as: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/UdFDuwE9IBJmAcr.png) \
   > &ensp;&ensp;&ensp;Then, the relaxed version of IRM becomes: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/9QlSJPwNbTZrg84.png) \
