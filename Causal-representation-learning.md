@@ -56,7 +56,7 @@
 # The risks of invariant risk minimization
 * Paper: [The Risks of Invariant Risk Minimization](https://arxiv.org/abs/2010.05761#:~:text=Recently,%20Arjovsky%20et%20al.%20(2019)%20proposed%20Invariant%20Risk%20Minimization%20(IRM),)
 
-# Invariance Principle Meets Information Bottleneck for Out-of-Distribution Generalization (IB-IRM)
+# Information bottleneck for invariant risk minimization (IB-IRM)
 * Paper: [Invariance Principle Meets Information Bottleneck for Out-of-Distribution Generalization](https://arxiv.org/abs/2106.06607v2)
 
 # Bayesian Invariant Risk Minimization (BayesionIRM)
