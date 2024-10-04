@@ -50,6 +50,9 @@
   > &ensp;&ensp;&ensp;Using the penalty obtained in Step 2, the general function of loss can be written as: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/kZWGHix6hdvwptC.png)
   
+# Sparse invariant risk minimization (SparseIRM)
+* Paper: [Sparse Invariant Risk Minimization](https://proceedings.mlr.press/v162/zhou22e.html#:~:text=In%20this%20paper,%20we%20propose%20a%20simple%20yet%20effective%20paradigm)
+
 
 # Structured representation
 * Paper: [Structure by Architecture: Structured Representations without Regularization](https://arxiv.org/abs/2006.07796#:~:text=We%20design%20a%20novel%20autoencoder%20architecture%20capable%20of%20learning%20a)
