@@ -70,6 +70,24 @@
   
 # Sparse invariant risk minimization (SparseIRM)
 * Paper: [Sparse Invariant Risk Minimization](https://proceedings.mlr.press/v162/zhou22e.html#:~:text=In%20this%20paper,%20we%20propose%20a%20simple%20yet%20effective%20paradigm)
+* Problem setting: IRM performs poorly in the case of over-parameterized deep neural netowrk. \
+  ![](https://s2.loli.net/2024/10/05/mwpO1G8XVbrEa6i.png) \
+  > **Empirical verification:** \
+  > ![](https://s2.loli.net/2024/10/05/BwEiI28VtaJY7Sq.png) \
+  > **Theoretical proof:** \
+  > &ensp;&ensp;&ensp; \
+  > **In addition, the authors find out that the reason of overfitting is mistakenly using some spurious features.** \
+  > ![](https://s2.loli.net/2024/10/05/SugKZqyicOR875v.png) \
+  > **Theoretical proof:** \
+  > &ensp;&ensp;&ensp;
+  
+* Solution:
+  * Key idea: The authors use **sparsity constraint in the training process to make the subnetwork small** so that the spurious and random features is prevented from leaking into the subnetwork and **the network has to identify and focus on invariant features to achieve smaller loss**.
+  * Sparse invariant risk minimization objective: \
+    ![](https://s2.loli.net/2024/10/05/2Qo3fU7jKuBrzml.png) \
+    where m is a binary mask to perform feature selection, K is used to control the total model size. In practice, m is reparameterized to be a independent Bernoulli random variables and transform the optimization objective as : \
+    ![](https://s2.loli.net/2024/10/05/UpWXPx2T7QqsFlj.png)
+
 
 
 # Structured representation
