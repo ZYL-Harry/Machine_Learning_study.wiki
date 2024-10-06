@@ -89,10 +89,12 @@
     where m is a binary mask to perform feature selection, K is used to control the total model size. In practice, m is reparameterized to be a independent Bernoulli random variables and transform the optimization objective as : \
     ![](https://s2.loli.net/2024/10/05/UpWXPx2T7QqsFlj.png)
 
-
-
 # Structured representation
 * Paper: [Structure by Architecture: Structured Representations without Regularization](https://arxiv.org/abs/2006.07796#:~:text=We%20design%20a%20novel%20autoencoder%20architecture%20capable%20of%20learning%20a)
 
 # CausalVAE
 * Paper: [CausalVAE: Structured Causal Disentanglement in Variational Autoencoder](https://arxiv.org/abs/2004.08697#:~:text=We%20thus%20propose%20a%20new%20VAE%20based%20framework%20named%20CausalVAE,)
+
+# CRP model
+* Paper: [Time Series Prediction With Events Disturbance Based Causal Representation Learning](https://openreview.net/forum?id=vgD20RxsC0)
+
