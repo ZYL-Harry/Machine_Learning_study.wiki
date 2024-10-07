@@ -100,4 +100,6 @@
 
 # iCITRIS
 * Paper: [iCITRIS: Causal Representation Learning for Instantaneous Temporal Effects](https://arxiv.org/abs/2206.06169v1)
-
+* **iTRIS: instantaneous temporal intervened sequences** \
+  A latent temporal causal process with **causal factors**, including causal relations **across time steps (i.e. temporal)** and **within a time step (i.e. instantaneous)**. \
+  ![](https://s2.loli.net/2024/10/07/QGSBNxtPViYsCdj.png)
