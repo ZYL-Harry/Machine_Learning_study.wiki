@@ -98,3 +98,6 @@
 # CRP model
 * Paper: [Time Series Prediction With Events Disturbance Based Causal Representation Learning](https://openreview.net/forum?id=vgD20RxsC0)
 
+* iCITRIS
+* Paper: [iCITRIS: Causal Representation Learning for Instantaneous Temporal Effects](https://arxiv.org/abs/2206.06169v1)
+
