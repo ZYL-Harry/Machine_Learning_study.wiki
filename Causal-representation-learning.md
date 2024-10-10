@@ -58,6 +58,11 @@
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/03/kZWGHix6hdvwptC.png) \
   > &ensp;&ensp;&ensp;Proof: \
   > &ensp;&ensp;&ensp;![](https://s2.loli.net/2024/10/05/RAXoUJr8FHsPxtj.png)
+## Environment inference
+* Paper: [Environment Inference for Invariant Learning](https://arxiv.org/abs/2010.07249)
+* Idea: Using a probability distribution q to a soft assignment of environments, which is obtained by capturing the worst-case environments for a fixed classifier
+  > Procedure: \
+  > Step 1: 
 
 # The risks of invariant risk minimization
 * Paper: [The Risks of Invariant Risk Minimization](https://arxiv.org/abs/2010.05761#:~:text=Recently,%20Arjovsky%20et%20al.%20(2019)%20proposed%20Invariant%20Risk%20Minimization%20(IRM),)
