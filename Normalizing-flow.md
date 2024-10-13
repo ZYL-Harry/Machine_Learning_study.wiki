@@ -3,7 +3,7 @@ Generative model is a kind of model used in self-supervised learning, it is main
 ![](https://krseoul.imgtbl.com/i/2024/07/15/6694a3ae6b28d.png) \
 In theory, the object is to maximize P(x) as \
 ![](https://krseoul.imgtbl.com/i/2024/07/15/6694ab69e352b.png) \
-_For flow-based models, they directly optimize the objective function._
+**_For flow-based models, they directly optimize the objective function._**
 
 # Definition
 Given data _X_ and latent feature _Z_, an invertible mapping _f: X→Z_, which is formulated as \
