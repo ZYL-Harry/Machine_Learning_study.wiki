@@ -1,3 +1,9 @@
+# Generative model
+Generative model is a kind of model used in self-supervised learning, it is mainly based on the idea of "**generate x based on given feature z with a network G**", which is shown in the following picture. \
+![](https://krseoul.imgtbl.com/i/2024/07/15/6694a3ae6b28d.png) \
+In theory, the object is to maximize P(x) as \
+![](https://krseoul.imgtbl.com/i/2024/07/15/6694ab69e352b.png)
+
 # Definition
 Given data _X_ and latent feature _Z_, an invertible mapping _f: X→Z_, which is formulated as \
   ![](https://imgos.cn/2024/08/15/66bdebb519eb7.png)
