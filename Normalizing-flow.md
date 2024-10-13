@@ -5,7 +5,7 @@ In theory, the object is to maximize P(x) as \
 ![](https://krseoul.imgtbl.com/i/2024/07/15/6694ab69e352b.png) \
 **_For flow-based models, they directly optimize the objective function._**
 
-# Definition
+# Introduction
 Given data _X_ and latent feature _Z_, an invertible mapping _f: X→Z_, which is formulated as \
   ![](https://imgos.cn/2024/08/15/66bdebb519eb7.png)
 * The change of variable theorem: \
