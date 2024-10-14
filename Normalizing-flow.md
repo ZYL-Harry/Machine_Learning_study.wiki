@@ -18,3 +18,12 @@ Given data _X_ and latent feature _Z_, an invertible mapping _f: X→Z_, which i
   ![](https://imgos.cn/2024/08/15/66bde881e8d41.png) \
   This setting allows us to **directly train the model via maximum likelihood** as we can compute the log marginal likelihood exactly. \
   As **the latent _Z_ is a normalized Gaussian distribution**, this method is called "Normalizing flow".
+
+# NICE
+* Paper: [NICE: Non-linear Independent Components Estimation](https://arxiv.org/abs/1410.8516)
+
+# Real NVP
+* Paper: [Density estimation using Real NVP](https://arxiv.org/abs/1605.08803)
+
+# Glow
+* Paper: [Glow: Generative Flow with Invertible 1x1 Convolutions](https://arxiv.org/abs/1807.03039)
