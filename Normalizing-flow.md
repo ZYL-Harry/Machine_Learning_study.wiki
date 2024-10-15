@@ -2,7 +2,7 @@
 Generative model is a kind of model used in self-supervised learning, it is mainly based on the idea of "**generate x based on given feature z with a network G**", which is shown in the following picture. \
 ![](https://krseoul.imgtbl.com/i/2024/07/15/6694a3ae6b28d.png) \
 In theory, the object is to maximize P(x) as \
-![](https://krseoul.imgtbl.com/i/2024/07/15/6694ab69e352b.png) \
+![](https://s2.loli.net/2024/10/15/8MBgK6ip2QmYl1j.png) \
 **_For flow-based models, they directly optimize the objective function._**
 
 # Introduction
