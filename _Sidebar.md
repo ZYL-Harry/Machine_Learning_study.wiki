@@ -15,6 +15,7 @@
 
 # Deep Learning
 1. [Mixture-of-Experts](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Mixture-of-Experts)
+2. [Transformer](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/Transformer)
 
 # Self-supervised Learning
 1. [InfoNCE Loss](https://github.com/ZYL-Harry/Machine_Learning_study/wiki/1.-InfoNCE-Loss)
